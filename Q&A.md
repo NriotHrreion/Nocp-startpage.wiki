@@ -1,5 +1,3 @@
-# Nocp-startpage Q&A
-
 如果你在这找不到你想要的答案, 那么你可以考虑去[Issues](https://github.com/NriotHrreion/Nocp-startpage/issues)反馈一下.
 
 ## Q: 如何自定义背景图片? 

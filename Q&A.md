@@ -1,4 +1,4 @@
-如果你在这找不到你想要的答案, 那么你可以考虑去[Issues](https://github.com/NriotHrreion/Nocp-startpage/issues)反馈一下.
+**如果你在这找不到你想要的答案, 那么你可以考虑去[Issues](https://github.com/NriotHrreion/Nocp-startpage/issues)反馈一下.**
 
 ## Q: 如何自定义背景图片? 
 **A:** 点击右上插件图标, 然后点击"选择文件"即可.

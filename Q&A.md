@@ -13,7 +13,7 @@
 **A:** 这是[Chromium](https://chromium.org)核心浏览器的安全提示, 你可以下载Chrome++或Edge++来永久关闭它. _(注: 你可以在百度上找到这些优化软件)_
 
 ## Q: 怎么切换搜索引擎?
-**A:** 该功能还在开发中.
+**A:** 该功能还在开发中, 将在下一个版本更新
 
 ## Q: 遇到Bug怎么办?
 **A:** 用[Issues](https://github.com/NriotHrreion/Nocp-startpage/issues)反馈给我呀!

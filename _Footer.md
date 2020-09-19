@@ -1,1 +1,1 @@
-_Copyright &copy; NriotHrreion 2020_
+_Copyright &copy; 2020 NriotHrreion <[nriot233@outlook.com](mailto:nriot233@outlook.com)>_

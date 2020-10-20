@@ -10,7 +10,7 @@
 **A:** 点击搜索框右侧麦克风图标, 然后说话. _(注: 语音搜索可能会出现无法识别的情况)_
 
 ## Q: 禁用开发人员扩展应用?
-**A:** 这是[Chromium](https://chromium.org)核心浏览器的安全提示, 你可以下载Chrome++或Edge++来永久关闭它. _(注: 你可以在百度上找到这些优化软件)_
+**A:** 这是[Chromium](https://chromium.org)核心浏览器的安全提示, 你可以下载[Chrome++](https://shuax.com/project/chrome)或[Edge++](https://shuax.com/project/edge)来永久关闭它. _(注: 你可以在百度上找到这些优化软件)_
 
 ## Q: 怎么切换搜索引擎?
 **A:** 点击右上插件图标, 在切换搜索引擎一栏下设置.

@@ -15,5 +15,8 @@
 ## Q: 怎么切换搜索引擎?
 **A:** 点击右上插件图标, 在切换搜索引擎一栏下设置.
 
+## Q: Demo网页空白怎么办?
+**A:** Demo网页暂时没有更新, 等之后我有空了再整 _~~(鸽)~~_
+
 ## Q: 遇到Bug怎么办?
 **A:** 用[Issues](https://github.com/NriotHrreion/Nocp-startpage/issues)反馈给我呀!
